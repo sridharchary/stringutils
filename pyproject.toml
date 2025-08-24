@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>61.0"]
+build-backend="setuptools.build_meta"
+
+[project]
+name="stringuitls"
+version="0.1.0"
+description = "Extra string Functions: camelCase 🔛 snake_case, slugify, palindrome check."
+readme= "README.md"
+license={text="MIT"}
+author=[
+    {name="devarakonda sridhar", email="sridharadhi50@gmail.com"}
+]
+dependencies = []
+requires = "3.7"
+
+[project.urls]
+Homepage =
